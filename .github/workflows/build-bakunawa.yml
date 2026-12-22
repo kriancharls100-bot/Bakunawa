@@ -24,7 +24,7 @@ jobs:
           set -euo pipefail
           mkdir -p project
           unzip -q bakunawa_leech_mod_v4.zip -d project
-          BUILD_FILE="$(find project -type f \\( -name build.gradle -o -name build.gradle.kts \\) | sort | head -n 1)"
+          BUILD_FILE="$(find project -type f \( -name build.gradle -o -name build.gradle.kts \) | sort | head -n 1)"
           if [ -z "$BUILD_FILE" ]; then
             echo 'No build.gradle or build.gradle.kts found in the ZIP.'
             find project -maxdepth 4 -type f | sort | head -n 200
